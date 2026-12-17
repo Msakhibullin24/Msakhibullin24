@@ -1,6 +1,5 @@
 # Минтимер Сахибуллин
 
-Студент Казанского государственного института культуры. Занимаюсь цифровыми инструментами для художественного образования, музейного наследия и исследованиями с открытым кодом.
 
 - [Портфолио и демонстрации проектов](https://mintimer-sakhibullin.msakhibullin24.chatgpt.site)
 - [Clarity-Art — цифровой практикум](https://github.com/Clarity-Point/Clarity-Art)
@@ -8,7 +7,6 @@
 
 ## Research and reproducibility
 
-I study at the Kazan State Institute of Culture and work on reproducible learning analytics, open educational tools, and digital heritage.
 
 - [ORCID · 0009-0004-8425-5445](https://orcid.org/0009-0004-8425-5445)
 - [Research profile and collaboration · English](https://mintimer-sakhibullin.msakhibullin24.chatgpt.site/en.html#research)
